@@ -853,10 +853,10 @@
 <div class="hero">
 <span class="badge">Boston Onnuri Church</span>
 <h1>예배 출석 보고 시스템<br/>사용 가이드</h1>
-<p class="sub">12개 예배의 주간 출석을 제출·조회하고, 운영위원회 보고서와 월간보고서를 한곳에서 작성합니다.</p>
+<p class="sub">13개 예배의 주간 출석을 제출·조회합니다.</p>
 <div class="hero-meta">
 <div><span>문서 종류</span><strong>사용자·관리자 통합 가이드</strong></div>
-<div><span>최종 수정</span><strong>2026년 4월</strong></div>
+<div><span>최종 수정</span><strong>2026년 12월</strong></div>
 <div><span>대상</span><strong>예배 인원 계수 담당자 · 예배담당 교역자 </strong><span style='font-size: 13.12px; font-weight: 700; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;'>·</span><strong style='font-size: 0.82rem; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;'>행정간사</strong></div>
 </div>
 </div><div class="access-box">
@@ -877,15 +877,14 @@
 <a href="#sec2"><span class="num">2장</span> 전체 사용 흐름</a>
 <a href="#sec3"><span class="num">3장</span> 일반 사용자 가이드</a>
 <a href="#sec4"><span class="num">4장</span> 관리자 가이드</a>
-<a href="#sec5"><span class="num">5장</span> 수정 모드 · 보고서 생성</a>
-<a href="#sec6"><span class="num">6장</span> 자주 묻는 질문</a>
+<a href="#sec6"><span class="num">5장</span> 자주 묻는 질문</a>
 </div>
 </div>
 <!-- ═══ 1장. 시스템 개요 ═══ -->
 <div class="section" id="sec1">
 <div class="section-title"><span class="ch">1장</span>시스템 개요</div>
 <p class="lead">
-      예배 출석 보고 시스템은 보스턴 온누리교회의 여러 형태의 <strong>예배</strong>에 대한 주간 출석 인원을 담당자가 직접 제출하고, 행정간사가 이를 취합하여 예배인원을 관리하고, 운영위원회 보고서와 월간보고서를 생성을 돕는 온라인 도구입니다.
+      예배 출석 보고 시스템은 보스턴 온누리교회의 여러 형태의 <strong>예배</strong>에 대한 주간 출석 인원을 담당자가 직접 제출하고, 행정간사가 이를 취합하여 예배인원을 관리하는 온라인 도구입니다.
     </p>
 <div class="subsection-title">1-1. 무엇을 할 수 있나</div>
 <div class="sys-card">
@@ -932,7 +931,7 @@
 <div class="section" id="sec2">
 <div class="section-title"><span class="ch">2장</span>전체 사용 흐름</div>
 <p class="lead">
-      출석 정보는 다음 네 단계를 거쳐 최종 보고서로 완성됩니다. 승인자가 따로 없는 <strong>제출형 시스템</strong>이며, 모든 데이터는 구글 스프레드시트에 실시간 저장됩니다.
+      출석 정보는 다음 세 단계를 거쳐 관리됩니다. 승인자가 따로 없는 <strong>제출형 시스템</strong>이며, 제출한 내용은 즉시 안전하게 저장됩니다.
     </p>
 <div class="flow">
 <div class="flow-step start">
@@ -944,7 +943,7 @@
 <div class="flow-step">
 <div class="fs-num">2단계</div>
 <div class="fs-name">저장</div>
-<div class="fs-desc">구글 스프레드시트에<br/>자동 기록</div>
+<div class="fs-desc">제출 즉시<br/>자동 기록</div>
 </div>
 <div class="flow-arrow">▸</div>
 <div class="flow-step final">
@@ -971,7 +970,7 @@
 <tr>
 <th>2단계 · 저장</th>
 <td>시스템 자동</td>
-<td>제출 버튼을 누르는 순간 구글 스프레드시트에 한 줄로 저장됨</td>
+<td>제출 버튼을 누르는 순간 자동으로 저장됨</td>
 </tr>
 <tr>
 <th>3단계 · 조회·수정</th>
@@ -1005,7 +1004,7 @@
 <li><strong>예배 날짜</strong> — 실제 예배가 드려진 날짜 (오늘이 아닐 수 있음)</li>
 <li><strong>예배 종류</strong> — 아래 목록에서 하나 선택</li>
 <li><strong>인원수</strong> — 예배별로 항목 구성이 다름 (3-2절 참고)</li>
-<li><strong>서명</strong> — 제출하는 본인 이름</li>
+<li><strong>서명</strong> — 제출하는 본인 이름 (<strong>한글 또는 영문, 20자 이내</strong>로 입력합니다. 숫자·기호가 들어가면 제출되지 않습니다.)</li>
 </ul>
 </div>
 </div>
@@ -1028,11 +1027,11 @@
 <td><strong>현장</strong> + <strong>온라인</strong> → 합계는 자동 계산</td>
 </tr>
 <tr>
-<th>예꿈 · 꿈땅 · 중등부 · 고등부</th>
+<th>예꿈 영아부 · 예꿈 유치부 · 꿈땅 · PW 중등부 · PW 고등부</th>
 <td><strong>학생</strong> + <strong>교역자·교사</strong> + <strong>그 외</strong> → 합계는 자동 계산</td>
 </tr>
 <tr>
-<th>그 외 모든 예배<br/><span style="font-weight:400;color:#6e6a61;font-size:.82rem;">(주일 1부, 주일 2부, 수요, 이음, 위윈, 위윈EM)</span></th>
+<th>그 외 모든 예배<br/><span style="font-weight:400;color:#6e6a61;font-size:.82rem;">(주일 1부, 주일 2부, 주일 3부 EM, 이음, 위윈, 수요)</span></th>
 <td><strong>총 인원</strong> — 단일 숫자 하나만 입력</td>
 </tr>
 </tbody>
@@ -1042,10 +1041,11 @@
       합계 칸은 직접 입력할 수 없으며, 각 항목에 숫자를 입력하면 <strong>자동으로 더해집니다</strong>. 숫자가 0이더라도 반드시 0을 입력해 주세요 (빈칸은 제출되지 않습니다).
     </div>
 <div class="subsection-title">3-3. 제출 내역 달력으로 확인하기</div>
-<p>제출 화면 아래쪽에 <strong>제출 내역 확인 달력</strong>이 있습니다. 이 달력은 누구나 볼 수 있으며, 월별로 이동하면 어떤 날짜에 어떤 예배가 제출되었는지 태그 형태로 표시됩니다.</p>
+<p>제출 화면 아래쪽에 <strong>제출 내역 확인 달력</strong>이 있습니다. 이 달력은 누구나 볼 수 있으며, 월별로 이동하면 날짜마다 제출된 건수와 인원이 표시됩니다.</p>
 <ul class="clean">
 <li>왼쪽·오른쪽 <strong>화살표</strong>로 월을 이동합니다.</li>
-<li>날짜 칸의 <strong>네이비색 태그</strong>는 해당 날짜에 제출된 예배 종류를 뜻합니다.</li>
+<li>날짜 칸의 <strong>네이비색 태그</strong>는 해당 날짜에 제출된 <strong>건수</strong>를, 그 아래 숫자는 <strong>인원 합계</strong>를 뜻합니다.</li>
+<li>날짜를 누르면 그날의 예배별 인원이 펼쳐지며, 아직 제출되지 않은 예배는 <strong>미제출</strong>로 표시됩니다.</li>
 <li>이 달력에서는 수정·삭제가 불가능하며 <strong>조회 전용</strong>입니다.</li>
 </ul>
 <div class="subsection-title">3-4. 이미 제출한 내용을 다시 제출할 때</div>
@@ -1054,14 +1054,14 @@
 <div class="cb-num">①</div>
 <div class="cb-body">
 <h4>본인 이름 (서명)</h4>
-<p>덮어쓰기를 요청하는 본인 이름을 입력합니다.</p>
+<p>덮어쓰기를 요청하는 본인 이름을 입력합니다. (한글 또는 영문, 20자 이내)</p>
 </div>
 </div>
 <div class="card-block">
 <div class="cb-num">②</div>
 <div class="cb-body">
 <h4>덮어쓰기 사유</h4>
-<p>왜 기존 기록을 바꾸는지 간단히 적습니다 (예: "숫자 오타 수정", "온라인 인원 빠졌었음").</p>
+<p>왜 기존 기록을 바꾸는지 간단히 적습니다 (예: "숫자 오타 수정", "온라인 인원 빠졌었음"). 사유는 200자 이내로 입력합니다.</p>
 </div>
 </div>
 <div class="warn-box">
@@ -1101,34 +1101,34 @@
       관리자 로그인은 <strong>일정 시간 동안 유지</strong>되며, 이후에는 비밀번호를 새로 입력해야 합니다. 브라우저를 새로고침하면 바로 로그인이 풀리니 주의해 주세요.
     </div>
 <div class="subsection-title">4-2. 관리자 뷰의 달력</div>
-<p>관리자 뷰의 달력은 일반 달력과 비슷해 보이지만 <strong>각 태그를 누를 수 있습니다</strong>. 태그를 누르면 해당 제출 건의 상세 내용이 펼쳐지며, 그 자리에서 수정 또는 삭제 버튼이 나타납니다.</p>
+<p>관리자 뷰의 달력은 일반 달력과 비슷해 보이지만 <strong>날짜를 누르면</strong> 그날의 예배별 제출 내용이 펼쳐지며, 예배마다 <strong>수정</strong>·<strong>삭제</strong> 버튼이 함께 나타납니다.</p>
 <div class="subsection-title">4-3. 출석 내용 수정하기</div>
 <div class="card-block">
 <div class="cb-num">1</div>
 <div class="cb-body">
-<h4>태그 선택 후 수정 버튼 클릭</h4>
-<p>달력에서 수정할 예배를 누르면 상세 영역이 펼쳐집니다. 그 안의 <strong>수정</strong> 버튼을 누르면 화면 아래쪽에서 <strong>슬라이드 창</strong>이 올라옵니다.</p>
+<h4>날짜 선택 후 수정 버튼 클릭</h4>
+<p>달력에서 수정할 예배가 있는 날짜를 누르면 상세 영역이 펼쳐집니다. 해당 예배 옆의 <strong>수정</strong> 버튼을 누르면 화면 아래쪽에서 <strong>슬라이드 창</strong>이 올라옵니다.</p>
 </div>
 </div>
 <div class="card-block">
 <div class="cb-num">2</div>
 <div class="cb-body">
 <h4>인원수 · 이름 · 사유 입력</h4>
-<p>새 인원수로 바꿔 입력한 뒤, <strong>수정하는 본인 이름</strong>과 <strong>수정 사유</strong>를 적습니다. 수정 사유는 나중에 어떤 기록이 왜 바뀌었는지 추적하는 데 쓰이므로 구체적으로 적어 주세요.</p>
+<p>새 인원수로 바꿔 입력한 뒤, <strong>수정하는 본인 이름</strong>과 <strong>수정 사유</strong>를 적습니다. 수정 사유는 나중에 어떤 기록이 왜 바뀌었는지 추적하는 데 쓰이므로 구체적으로 적어 주세요. 이름은 한글 또는 영문 20자 이내, 사유는 200자 이내로 입력합니다.</p>
 </div>
 </div>
 <div class="card-block">
 <div class="cb-num">3</div>
 <div class="cb-body">
 <h4>저장 버튼 클릭</h4>
-<p><span class="btn-inline">저장</span> 버튼을 누르면 구글 스프레드시트의 해당 행이 즉시 갱신됩니다. 취소하려면 슬라이드 창의 <strong>취소</strong> 버튼을 누릅니다.</p>
+<p><span class="btn-inline">저장</span> 버튼을 누르면 해당 기록이 즉시 수정됩니다. 취소하려면 슬라이드 창의 <strong>취소</strong> 버튼을 누릅니다.</p>
 </div>
 </div>
 <div class="subsection-title">4-4. 출석 기록 삭제하기</div>
-<p>수정과 동일한 방식으로 시작합니다. 달력에서 태그를 누르고 상세 영역의 <strong>삭제</strong> 버튼을 누르면 삭제 확인 슬라이드 창이 올라옵니다. 본인 이름과 삭제 사유를 반드시 적어야 하며, 최종 확인을 누르면 해당 행이 스프레드시트에서 완전히 제거됩니다.</p>
+<p>수정과 동일한 방식으로 시작합니다. 달력에서 날짜를 누르고 해당 예배 옆의 <strong>삭제</strong> 버튼을 누르면 삭제 확인 슬라이드 창이 올라옵니다. 본인 이름(한글 또는 영문, 20자 이내)과 삭제 사유(200자 이내)를 반드시 적어야 하며, 최종 확인을 누르면 해당 기록이 완전히 삭제됩니다.</p>
 <div class="warn-box">
 <span class="t-label">주의</span>
-      삭제는 되돌릴 수 없습니다. 기록 자체를 남기고 숫자만 바꾸고 싶다면 <strong>삭제 대신 수정</strong>을 쓰는 것이 좋습니다. 혹시 실수로 지웠다면 구글 스프레드시트의 <strong>버전 기록</strong>에서 복구가 가능하니 바로 행정 간사에게 알려 주세요.
+      삭제는 되돌릴 수 없습니다. 기록 자체를 남기고 숫자만 바꾸고 싶다면 <strong>삭제 대신 수정</strong>을 쓰는 것이 좋습니다. 혹시 실수로 지웠다면 바로 <strong>행정 간사</strong>에게 알려 주세요.
     </div>
 <div class="subsection-title">4-5. 로그아웃</div>
 <p>관리자 뷰 상단의 <strong>로그아웃</strong> 버튼을 누르면 즉시 로그인이 해제되고 일반 사용자 화면으로 돌아갑니다. 이 때 숨겨져 있던 제출 화면과 조회 달력이 다시 나타납니다.</p><p><span style='color: rgb(184, 137, 46); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 1px;'><br/></span></p><p><span style='font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; color: rgb(184, 137, 46); font-size: 0.78rem; font-weight: 700; letter-spacing: 1px;'>5장   </span><span style='font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; color: rgb(28, 50, 84); font-size: 1.4rem; font-weight: 800;'>자주 묻는 질문</span></p></div><div class="section" id="sec6">
@@ -1145,17 +1145,17 @@
 <div class="faq-item">
 <div class="faq-q">관리자 비밀번호를 잘못 입력하면 어떻게 되나요?</div>
 <div class="faq-a">
-        "비밀번호가 올바르지 않습니다" 안내가 뜨고, 다시 입력할 수 있습니다. <strong>비밀번호 관리에 각별히 주의</strong>해 주시고, 외부에 노출되지 않도록 안전하게 보관해 주세요.</div></div>
+        "비밀번호가 틀렸습니다" 안내가 뜨고, 다시 입력할 수 있습니다. 다만 여러 번 잘못 입력하시면 일정 시간 동안 로그인이 제한될 수 있습니다. <strong>비밀번호 관리에 각별히 주의</strong>해 주시고, 외부에 노출되지 않도록 안전하게 보관해 주세요.</div></div>
 <div class="faq-item">
 <div class="faq-q">실수로 출석 기록을 삭제했어요. 복구할 수 있나요?</div>
 <div class="faq-a">
-        시스템 자체에는 복구 기능이 없지만, 모든 데이터가 저장되는 <strong>구글 스프레드시트의 버전 기록</strong>에서 이전 상태로 되돌릴 수 있습니다. 빠르게 행정 간사에게 알려 주세요. 스프레드시트의 파일 → 버전 기록 메뉴에서 삭제 직전 시점으로 되돌리면 복구됩니다.
+        화면에서 직접 복구할 수는 없습니다. 삭제한 사실을 알게 되면 바로 <strong>행정 간사</strong>에게 알려 주세요. 관리자 권한으로 별도의 안전한 절차를 통해 복구를 도와 드립니다.
       </div>
 </div>
 <div class="faq-item">
-<div class="faq-q">일반 사용자도 달력에서 태그를 누르면 수정할 수 있나요?</div>
+<div class="faq-q">일반 사용자도 달력에서 날짜를 누르면 수정할 수 있나요?</div>
 <div class="faq-a">
-        아니요. 일반 사용자가 보는 달력은 <strong>조회 전용</strong>이라 태그를 눌러도 수정·삭제 메뉴가 나타나지 않습니다. 수정·삭제는 관리자 모드에 로그인한 상태에서만 가능합니다.
+        아니요. 일반 사용자가 보는 달력은 <strong>조회 전용</strong>이라 날짜를 눌러도 수정·삭제 버튼이 나타나지 않습니다. 수정·삭제는 관리자 모드에 로그인한 상태에서만 가능합니다.
       </div>
 </div>
 <div class="faq-item">
